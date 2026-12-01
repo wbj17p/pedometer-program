@@ -1,0 +1,22 @@
+{
+  "name": "nodered-heroku-test",
+  "version": "1.0.0",
+  "description": "https://www.wissel.net/blog/2018/02/running-nodered-on-heroku-with-salesforce.html",
+  "main": "index.js",
+  "scripts": {
+        "start": "node-red --settings ./.node-red/settings.js --userDir ./.node-red",
+        "debug": "node-red --inspector --settings ./.node-red/settings.js --userDir ./.node-red",
+		"test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+        "nodered",
+        "salesforce",
+        "middleware"
+  ],  
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "node-red": "^1.0.3",
+    "node-red-contrib-salesforce": "^0.7.3"
+  }
+}
